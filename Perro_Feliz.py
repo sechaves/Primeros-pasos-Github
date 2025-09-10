@@ -42,9 +42,9 @@ perro_laura = Perro(8, "Dutch", "cafes", "cafe con negro", "san bernardo", "tris
 perro_maria = Perro(14, "Hosea", "miel", "amarillo y blanco", "poodle", "asustado")
 
 #Primer Print con atributos de cada perro
-print(f"Mi perro se llama {mi_perro.nombre}, tiene {mi_perro.edad} años tiene ojos de color {mi_perro.color_ojos}y pelaje de color {mi_perro.color_pelaje}. Su raza es {mi_perro.raza}.")
-print(f"El perro de Laura se llama {perro_laura.nombre}, tiene {perro_laura.edad} años tiene ojos de color {perro_laura.color_ojos}y pelaje de color {perro_laura.color_pelaje}. Su raza es {perro_laura.raza}.")
-print(f"El perro de Maria se llama {perro_maria.nombre}, tiene {perro_maria.edad} años tiene ojos de color {perro_maria.color_ojos}y pelaje de color {perro_maria.color_pelaje}. Su raza es {perro_maria.raza}.")
+print(f"Mi perro se llama {mi_perro.nombre}, tiene {mi_perro.edad} años tiene ojos de color {mi_perro.color_ojos} y pelaje de color {mi_perro.color_pelaje}. Su raza es {mi_perro.raza}.")
+print(f"El perro de Laura se llama {perro_laura.nombre}, tiene {perro_laura.edad} años tiene ojos de color {perro_laura.color_ojos} y pelaje de color {perro_laura.color_pelaje}. Su raza es {perro_laura.raza}.")
+print(f"El perro de Maria se llama {perro_maria.nombre}, tiene {perro_maria.edad} años tiene ojos de color {perro_maria.color_ojos} y pelaje de color {perro_maria.color_pelaje}. Su raza es {perro_maria.raza}.")
 
 #Lista de Objetos
 perros = [mi_perro, perro_laura, perro_maria]
