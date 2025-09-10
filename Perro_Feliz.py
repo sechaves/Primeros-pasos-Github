@@ -1,5 +1,5 @@
 #Autor: Sergio Gabriel Chaves Mosquera
-#Trabajo: Primeros Pasos Github
+#Asignación: Primeros Pasos Github
 #Objetivo del programa: Mostrar el estado de animo de un objeto dentro de la clase Perro
 
 class Perro:
@@ -79,3 +79,5 @@ for Perro in perros:
     else:
         Perro.animo = "Triste"
         print(f"En la noche, {Perro.nombre} esta {Perro.animo} porque no ha ni comido, paseado ni lo han acariciado.")
+
+#Los perros tienen diferentes estados de animo porque no todos han cumplido los 3 metodos de comer, pasear y ser acariciado.
