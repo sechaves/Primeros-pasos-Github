@@ -24,15 +24,15 @@ class Perro:
         print(f"Hola, mi nombre es {self.nombre}")
         
     def acariciar(self):
-        print(f"{self.nombre} fue acariciado.")
+        print(f"*{self.nombre} fue acariciado.*")
         self.acariciado = True
            
     def alimentar(self):
-        print(f"{self.nombre} ya comió.")
+        print(f"*{self.nombre} ya comió.*")
         self.alimentado = True
     
     def pasear(self):
-        print(f"{self.nombre} ya fue sacado a dar un paseo.")
+        print(f"*{self.nombre} ya fue sacado a dar un paseo.*")
         self.paseado = True
 
 
