@@ -4,7 +4,6 @@ Asignación: Primero Pasos Github
 
 Proyecto: Perro_Feliz.py
 
-Descripción: En este repositorio se encuentra el archivo Perro_Feliz.py El programa tiene como objetivo crear una clase Perro con atributos y métodos que representen su comportamiento. Según las interacciones (acariciar, alimentar, pasear), el perro cambia su estado de ánimo al final del día.
-
+Descripción: En este repositorio se encuentra el archivo "Perro_Feliz.py" El programa tiene como objetivo que el usuario pueda crear un objeto de la clase Perro y asignarle sus propios atributos tales como nombre, edad, color, entre otros. Ya con estos atributos, se interactuara con el objeto ejecutando algunos métodos, lo que cambiara su estado de animo original, que por defecto, es triste.
 Adjunto evidencia de funcionamiento del programa y su salida en consola
-<img width="951" height="320" alt="image" src="https://github.com/user-attachments/assets/4d9071ee-b13e-4ac9-a0be-69d1414803d2" />
+<img width="1034" height="274" alt="image" src="https://github.com/user-attachments/assets/c9f173e2-b81a-4e7f-bd8d-32ae63920f76" />
